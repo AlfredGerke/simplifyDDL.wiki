@@ -8,7 +8,7 @@ Folgende Zeichen dürfen verwendet werden
 - Zahlen: `0..9`
 - Zusätzlich: `{ } : = . ; + - %` 
 - Buchstaben immer groß schreiben
-- keine Umlaute, Umlatue entsprechend auflösen (z.B.: Ä = AE) 
+- keine Umlaute, Umlaute entsprechend auflösen (z.B.: Ä = AE) 
 - kein scharfes S, scharfes S entsprechend auflösen (ß = SS)
 
 
@@ -22,21 +22,21 @@ Beispiel: `{FK:=<TABELLE>.<FELDNAME>;0:DCUC}`
 Beispiel: `{UNIQUE.KEY:=%%<UNIQUEKEY>%%}{IDX:=%%<INDEX>%%;0:DESC}` 
 
 - Wertzuweiseungen werden mit := dargestellt (Pascal-Syntax)       
-Beispiel: `{FK:=TABELE.ID}`
+Beispiel: `{FK:=TABELLE.ID}`
 
 - Anweisungen in einem Befehl werden mit einem Semikolon getrennt       
-Beispiel: `{FK:=TABELE.ID;0:DCUC}`
+Beispiel: `{FK:=TABELLE.ID;0:DCUC}`
 
-- Zusätzliche Anweisungen in einem Befehl werden mit einem Nullbasierten Index 
+- Zusätzliche Anweisungen in einem Befehl werden mit einem Null-basierten Index 
 versehen       
 Beispiel: `{FK:=<TABELLE>.<FELDNAME>;0:DCUC} -> 0:DCUC`
 
 - Der Index wird mit einem : der Anweisung zugewiesen      
 
-- Der Index für zustäzliche Anweisungen ist immer konstant, egal in welcher 
+- Der Index für zusätzliche Anweisungen ist immer konstant, egal in welcher 
 Reihenfolge die Anweisungen eingetragen werden oder ob Anweisungen nur teilweise
 verwendet werden       
-Beispiel: `{FK:=TABELE.ID;0:DCUC -> 0:DCUC} -> 0:DCUC -> 0 bleibt immer mit der Anweisung DCUC verbunden`  
+Beispiel: `{FK:=TABELLE.ID;0:DCUC -> 0:DCUC} -> 0:DCUC -> 0 bleibt immer mit der Anweisung DCUC verbunden`  
 
 - Die direkte Zuweisung benötigt keinen Index       
 Beispiel: `{FK:=<TABELLE>.<FELDNAME>;0:DCUC} -> FK:=<TABELLE>.<FELDNAME>`
