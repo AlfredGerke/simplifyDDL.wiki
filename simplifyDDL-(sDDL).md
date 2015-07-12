@@ -19,12 +19,12 @@ Es werden alle notwendigen Scripte und Beispiele eingeführt.
 Das in diesem Projekt beschriebene Vorgehen, Standardaufgaben bei der Datenmodelierung
 teilweise oder komplett zu generieren, hat seinen Ursprung in dem Projekt [ZABonline](ZABonline "ZABonline - Einarbeitung in die Entwicklung von Web-Anwendugen mit WaveMaker").
 
-ZABonline ist ein Testprojekt mit die Möglichkeiten von WaveMakter 6.7.0 austestet werden.
+ZABonline ist ein Testprojekt mit dem die Möglichkeiten von WaveMakter 6.7.0 austestet werden.
 
-Im Zug dieser Entwicklung wurden dieverse [`SQL-Scripte`](ZABonline/tree/master/source/script/script "SQL-Scripte vom ZABonline") angelegt um die Datenbasis für das Projekt festzulegen.
-Um die Arbeit zu vereinfachen wurden immer wiederkehrende Aufagaben vereinheitlicht, in einen Standard gebracht und von Hilfsroutinen teilweise oder komplett übernommen.
+Im Zuge dieser Entwicklung wurden diverse [`SQL-Scripte`](ZABonline/tree/master/source/script/script "SQL-Scripte vom ZABonline") angelegt um die Datenbasis für das Projekt festzulegen.
+Um die Arbeit zu vereinfachen wurden immer wiederkehrende Aufgaben vereinheitlicht, in einen Standard gebracht und von Hilfsroutinen teilweise oder komplett übernommen.
 
-Diese Hilfsroutinen befinden sich in den Scripten [`create_tools.sql`](ZABonline/source/script/script/create_tools.sql "create_tools.sql") und [`create_hibernate_workaround.sql`](ZABonline/source/script/script/create_hibernate_workaround.sql "create_hibernate_workaround.sql"). 
+Diese Hilfsroutinen befinden sich in den Skripten [`create_tools.sql`](ZABonline/source/script/script/create_tools.sql "create_tools.sql") und [`create_hibernate_workaround.sql`](ZABonline/source/script/script/create_hibernate_workaround.sql "create_hibernate_workaround.sql"). 
 
 Dieses Projekt soll das in ZABonline eingeführte Verfahren zur Generierung von DDL-Inhalten vereinfachen und erweitern.
 
@@ -32,9 +32,8 @@ Voraussetzungen
 ---------------
 
 ### Entwicklung unter Firebird
-*simplifyDDL* wendet sich an Datenmodellentwickler für Firebird. 
-Wann immer es sinnvoll erscheint, werden Sprachelemente genutzt, die speziell von Firebird zur Verfügung gestellt 
-werden und nicht notwendigerweise in anderen Datenbanksystemen vorhanden sind.
+*simplifyDDL* wendet sich an Modellentwickler für Firebird. 
+Wann immer es sinnvoll erscheint, werden Sprachelemente genutzt, die speziell von Firebird zur Verfügung gestellt werden und nicht notwendigerweise in anderen Datenbanksystemen vorhanden sind.
 Eine Ausweitung auf andere Datenbanksysteme ist in dieser Entwicklungsphase nicht
 vorgesehen. Über folgenden Link: [Firebird Download](http://www.firebirdsql.org/en/firebird-2-5-4/ "Firebird Download")
 kann die aktuellste Version für alle gängigen Plattformen bezogen werden. 
@@ -95,7 +94,7 @@ und deren Felder eingebettet wird.
 Diese Befehl werden ausgelesen, es wird ein Dictionary erstellt, auf der Grundlage des
 Dictionary wird ein Script mit der gewünschten DDL Syntax erstellt.
 
-Ziel ist es, beim Entwurf eines Datenbankmodells auf schnelle Art ein lauffähiges 
+Ziel ist es, beim Entwurf eines Datenbankmodells auf Scriptbasis, auf schnelle Art ein lauffähiges 
 Ergebnis zu erhalten, ohne sich dabei um Standardaufgaben kümmern zu müssen.
 
 **Standardaufgaben:**
@@ -156,9 +155,9 @@ Für jede Tabelle wird wird ein Standardview erstellt.
 Im statischen Dictionary wird der Präfix für Standardviews festgelegt.
 Die Namensgebung, Prüfung auf Länge und Eindeutigkeit wird von *simplifyDDL* übernommen.
 
-### n:m Verbindungen realisieren
+### m:n Verbindungen realisieren
 Es wird eine zusätzliche Tabelle mit den Primärschlüssel zweier verschiedener Tabellen aus Foreign Keys eingerichtet.
-Im statischen Dictionary wird der Präfix für n:m Verbindungen festgelegt.
+Im statischen Dictionary wird der Präfix für m:n Verbindungen festgelegt.
 Die Namensgebung, Prüfung auf Länge und Eindeutigkeit wird von *simplifyDDL* übernommen.
 
 ### Reservierte Keywords prüfen
@@ -221,7 +220,7 @@ Befehl können hintereinander verkettet werden.
 Erst nach dem letzten Befehl wird der eigentlich Kommentar hinterlegt.
 Ein Befehl wird mit geschweiften Klammern begonnen und beendet.
 In einem Befehl kann ein oder mehrere Anweisungen untergebracht werden.
-Jede Anweisung bekommt einen Index vorangestellt. Der Index ist immer Nullbasiert.
+Jede Anweisung bekommt einen Index vorangestellt. Der Index ist immer Null-basiert.
 Eine bestimmte Anweisung in einem Befehl wird immer den selben Index besitzen. 
 
 ### Workflow
